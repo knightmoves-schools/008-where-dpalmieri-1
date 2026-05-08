@@ -1,1 +1,2 @@
 -- Add your SQL here
+SELECT SALARY FROM Employee WHERE SALARY <= 1162;
